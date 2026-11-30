@@ -1,0 +1,29 @@
+{
+  "dataset_id": "wikimedia/wikipedia",
+  "dataset_config": "20231101.ru",
+  "dataset_revision": "727c5c336521d6b3a47873b029630de3bfd89b97",
+  "datasets_version": "5.2.0",
+  "seed": 2026,
+  "shuffle_buffer_size": 2000,
+  "requested_general_tokens": 1500000,
+  "general_unit": "nonempty cleaned Wikipedia text line (paragraph/heading)",
+  "general_sampling": "shard and bounded-buffer streaming shuffle, not uniform global sample",
+  "preprocessing": "rules copied from original text_preprocessing.py; existing Bethesda lines preserved",
+  "overlap_audit": "all EU-TIRADS objects; normalized exact line match or full target sequence of >=5 tokens contained in source line; not semantic deduplication",
+  "bethesda": {
+    "original_docs": 23683,
+    "original_tokens": 747433,
+    "kept_docs": 23683,
+    "kept_tokens": 747433,
+    "sha256": "eb3888e011a698cf423650cdcdbd16d4dce0a4492d02a0c6a869788ec582774f",
+    "original_sha256": "eec0e8c822c481d298973d9ce71d028943dc33c9a9996dfaf018b48b8dd7d724"
+  },
+  "general": {
+    "articles_read": 2890,
+    "kept_docs": 80129,
+    "kept_tokens": 1500009,
+    "duplicate_paragraphs": 19727,
+    "sha256": "0ed1d0f33f6a43a7ffb8ce6e9627eb2f2c648056e93d360a8b5df0de2203fe5d"
+  },
+  "source_manifest_sha256": "90f77683e4df39a3a958c2a374da203af824feccc6bc52eefbe4bd5754c27f04"
+}

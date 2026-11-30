@@ -1,0 +1,56 @@
+{
+  "protocol_version": 1,
+  "corpus_hashes": {
+    "bethesda": "eb3888e011a698cf423650cdcdbd16d4dce0a4492d02a0c6a869788ec582774f",
+    "general": "0ed1d0f33f6a43a7ffb8ce6e9627eb2f2c648056e93d360a8b5df0de2203fe5d"
+  },
+  "dataset_hash": "4e8447e6d51a6ac2075dc1d76b77510253b636eaf07060c739d081e6f5f3d72d",
+  "splits_hash": "a24bf4a6cdaad1470e6fa048cf466d37dae8339cdddb174c39d79d283e10d41f",
+  "versions": {
+    "fasttext-wheel": "0.9.2",
+    "numpy": "2.5.2",
+    "scikit-learn": "1.9.0",
+    "pandas": "3.0.5"
+  },
+  "fasttext_params": {
+    "model": "skipgram",
+    "dim": 200,
+    "minn": 2,
+    "maxn": 5,
+    "ws": 5,
+    "epoch": 20,
+    "lr": 0.05,
+    "minCount": 2,
+    "thread": 1,
+    "bucket": 2000000,
+    "neg": 5,
+    "loss": "ns",
+    "wordNgrams": 1,
+    "t": 0.0001,
+    "lrUpdateRate": 100,
+    "verbose": 0
+  },
+  "volumes": [
+    50000,
+    250000,
+    500000
+  ],
+  "repeat_seeds": [
+    2026,
+    2027,
+    2028
+  ],
+  "classifier_C": [
+    0.1,
+    1.0,
+    10.0
+  ],
+  "classifier_class_weight": [
+    null,
+    "balanced"
+  ],
+  "inner_folds": 5,
+  "inner_class_1_policy": "always_train_never_validation",
+  "blas_threads": 1,
+  "sample_policy": "domain-specific seeded line permutation, exact whitespace budget, truncate last line; audit final prefix"
+}
